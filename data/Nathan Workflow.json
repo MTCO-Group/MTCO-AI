@@ -4741,6 +4741,14 @@
     "title": "Updated AES Transport Planner 5.3",
     "kind": "build",
     "detail": "Lee's changes of 25/11/2026."
+   },
+   {
+    "time": "11:04",
+    "title": "GitHub: 1 commit to Planner",
+    "kind": "github",
+    "repo": "LeeMcConvilleAES/Planner",
+    "tagline": true,
+    "detail": "Planner V5.3: movement order tick, service vehicles, Paul Atkinson. Plus 179 commits made by Ken and the apps"
    }
   ]
  },
