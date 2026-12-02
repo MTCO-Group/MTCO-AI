@@ -4757,6 +4757,12 @@
     "title": "Updated Ken Agent V32.4",
     "kind": "build",
     "detail": "Chris can ask Ken to put a whole site visit day in his calendar"
+   },
+   {
+    "time": "16:29",
+    "title": "Updated Ken Agent V32.5",
+    "kind": "build",
+    "detail": "Ken emails Chris the day before with what is in his diary for the next day"
    }
   ]
  },
