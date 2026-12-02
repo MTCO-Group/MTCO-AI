@@ -4750,6 +4750,14 @@
     "tagline": true,
     "detail": "Planner V5.3: movement order tick, service vehicles, Paul Atkinson. Plus 179 commits made by Ken and the apps"
    }
+  ],
+  "2026-12-02": [
+   {
+    "time": "09:44",
+    "title": "Updated Ken Agent V32.4",
+    "kind": "build",
+    "detail": "Chris can ask Ken to put a whole site visit day in his calendar"
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
