@@ -4771,6 +4771,12 @@
     "title": "Built Net2 Timesheet For A Week",
     "kind": "build",
     "detail": "Ken did not send the Weekly Timesheet on Monday 30/11 because Net2 Online refused his sign in (HTTP 502) from 21/11 to 02/12, and he only builds the…"
+   },
+   {
+    "time": "09:44",
+    "title": "Updated Net2 Timesheet For A Week 1.1",
+    "kind": "build",
+    "detail": "A third word, a CSV exported from the Net2 software on Ken's laptop (as Nathan saved in Automations\\Net2 Online\\Manual Reports for the week of 23/11)…"
    }
   ]
  },
