@@ -4777,6 +4777,12 @@
     "title": "Updated Net2 Timesheet For A Week 1.1",
     "kind": "build",
     "detail": "A third word, a CSV exported from the Net2 software on Ken's laptop (as Nathan saved in Automations\\Net2 Online\\Manual Reports for the week of 23/11)…"
+   },
+   {
+    "time": "10:39",
+    "title": "Updated Net2 Timesheet For A Week 1.2",
+    "kind": "build",
+    "detail": "With a CSV, Ken's audit is not written (the database in memory has none), which stopped 1.1 after the emails had gone."
    }
   ]
  },
