@@ -1634,6 +1634,26 @@
         }
       ],
       "proposed_at": "2026-11-11"
+    },
+    {
+      "id": "kensite-knowledge-sharing-on-unit-repairs",
+      "company": "kensite",
+      "name": "Knowledge Sharing on Unit Repairs",
+      "stage": "Proposed",
+      "category": "Workshop and Yard",
+      "owner": "Chloe Ainscough",
+      "proposed_by": "chloe.ainscough@kensite.co.uk",
+      "date": "Dec 2026",
+      "summary": "Captures from what fitters learn on a repair, so the more difficult fixes are kept and shared instead of li...",
+      "scope": "Captures from what fitters learn on a repair, so the more difficult fixes are kept and shared instead of living with one person, and the knowledge stays in the business.",
+      "how": "It takes what a fitter learned on a repair, the difficult fixes especially, and holds it as information the workshop can learn from later.",
+      "who": [
+        {
+          "who": "Other fitters",
+          "how": "they learn from the more difficult fixes rather than working them out again. New starters: they pick up the difficult fixes without having to find someone who has done one. Kensite: the knowledge stays in the business rather than leaving with the person."
+        }
+      ],
+      "proposed_at": "2026-12-04"
     }
   ],
   "plan": {
