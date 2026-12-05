@@ -5,7 +5,7 @@
  "quarter_minutes": 92331,
  "month_minutes": 5401,
  "week_minutes": 6864,
- "today_minutes": 1584,
+ "today_minutes": 0,
  "since": "2026-07-20",
  "adoption": {
   "weeks": [
@@ -100,8 +100,8 @@
  },
  "openrouter": {
   "today": {
-   "calls": 11,
-   "usd": 0.17
+   "calls": 0,
+   "usd": 0.0
   },
   "week": {
    "calls": 46,
@@ -124,5 +124,5 @@
    "usd": 9.28
   }
  },
- "updated": "2026-12-04T19:46+00:00"
+ "updated": "2026-12-05T00:00+00:00"
 }
