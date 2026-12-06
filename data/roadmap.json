@@ -1654,6 +1654,26 @@
         }
       ],
       "proposed_at": "2026-12-04"
+    },
+    {
+      "id": "mtco-customer-satisfaction-sub-agent-shared-inbox-reply-scoring",
+      "company": "mtco",
+      "name": "Customer Satisfaction Sub Agent - Shared Inbox Reply Scoring",
+      "stage": "Proposed",
+      "category": "Hire Desk and Sales",
+      "owner": "Nathan Mcguinness",
+      "proposed_by": "nathan.mcguinness@kensite.co.uk",
+      "date": "Dec 2026",
+      "summary": "Monitors MTCO Group shared inboxes for customer replies and categorises each reply (tone, language etc) to...",
+      "scope": "Monitors MTCO Group shared inboxes for customer replies and categorises each reply (tone, language etc) to give it a customer satisfaction score out of 100.",
+      "how": "It watches the shared inboxes for replies as they come in, categorises each reply by its tone, language and so on, and turns it into a score out of 100.",
+      "who": [
+        {
+          "who": "Senior leadership",
+          "how": "a rich insight into how the shared inboxes are performing, who does well and who doesn't."
+        }
+      ],
+      "proposed_at": "2026-12-06"
     }
   ],
   "plan": {
