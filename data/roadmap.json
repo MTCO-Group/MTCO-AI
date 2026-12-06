@@ -1674,6 +1674,26 @@
         }
       ],
       "proposed_at": "2026-12-06"
+    },
+    {
+      "id": "kensite-kensite-wrapped-customer-year-in-review",
+      "company": "kensite",
+      "name": "Kensite Wrapped - Customer Year in Review",
+      "stage": "Proposed",
+      "category": "Hire Desk and Sales",
+      "owner": "Nathan Mcguinness",
+      "proposed_by": "nathan.mcguinness@kensite.co.uk",
+      "date": "Dec 2026",
+      "summary": "Produces a Spotify Wrapped style year-in-review for each Kensite customer, sent out before the end of the y...",
+      "scope": "Produces a Spotify Wrapped style year-in-review for each Kensite customer, sent out before the end of the year, showing them their own year with Kensite. Different to the Pizza Tracker, which is the live delivery communication cycle as orders run; this is a one-off annual recap for the customer.",
+      "how": "Gathers data from our internal systems - MCS, Big Change and the like - and pulls out the relevant tidbits for each customer to build their Wrapped.",
+      "who": [
+        {
+          "who": "Customers",
+          "how": "their own year with Kensite in one piece. Hire desk: a clear view of who spends most on what."
+        }
+      ],
+      "proposed_at": "2026-12-06"
     }
   ],
   "plan": {
