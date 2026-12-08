@@ -4792,6 +4792,14 @@
     "kind": "build",
     "detail": "Ava is the AI agent for Ainscough Environmental Services (AES) and Ainscough Haulage: what Ken is to Kensite."
    }
+  ],
+  "2026-12-08": [
+   {
+    "time": "11:42",
+    "title": "Updated Nova Agent 1.1",
+    "kind": "build",
+    "detail": "Nova is the AI agent for Ainscough Environmental Services (AES) and Ainscough Haulage: what Ken is to Kensite."
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
