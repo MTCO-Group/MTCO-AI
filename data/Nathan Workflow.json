@@ -4845,6 +4845,12 @@
     "repo": "LeeMcConvilleAES/Planner",
     "tagline": true,
     "detail": "Planner V5.4: read Ken's feed when it is over 1 MB. Plus 395 commits made by Ken and the apps"
+   },
+   {
+    "time": "17:32",
+    "title": "Updated AES Transport Planner 5.4",
+    "kind": "build",
+    "detail": "The planner showed no jobs at all (Nathan, 09/12/2026)."
    }
   ]
  },
