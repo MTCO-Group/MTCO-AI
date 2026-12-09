@@ -4831,6 +4831,12 @@
     "title": "Updated MCS Zahara PO Import 1.8",
     "kind": "build",
     "detail": "Final review wave: exported POs go in a separate \"sent before\" CSV, never the main one; zero POs re-offered when priced; changed/cancelled exported P…"
+   },
+   {
+    "time": "16:12",
+    "title": "Updated MCS Zahara PO Import 2.0",
+    "kind": "build",
+    "detail": "Sent_fingerprint and sent_week carried like sent_before, so \"changed since sent\" compares with what was actually exported; expired POs with history s…"
    }
   ]
  },
