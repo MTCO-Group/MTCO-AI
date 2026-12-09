@@ -4825,6 +4825,12 @@
     "title": "Updated MCS Zahara PO Import 1.7",
     "kind": "build",
     "detail": "Catch-ups reach back only to the earliest week in the record (empty record: none)."
+   },
+   {
+    "time": "15:52",
+    "title": "Updated MCS Zahara PO Import 1.8",
+    "kind": "build",
+    "detail": "Final review wave: exported POs go in a separate \"sent before\" CSV, never the main one; zero POs re-offered when priced; changed/cancelled exported P…"
    }
   ]
  },
