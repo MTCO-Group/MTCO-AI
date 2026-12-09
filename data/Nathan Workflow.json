@@ -4800,6 +4800,26 @@
     "kind": "build",
     "detail": "Nova is the AI agent for Ainscough Environmental Services (AES) and Ainscough Haulage: what Ken is to Kensite."
    }
+  ],
+  "2026-12-09": [
+   {
+    "time": "15:27",
+    "title": "Updated Kensite Humanizer 1.3",
+    "kind": "build",
+    "detail": "Removes \"I hope this guide has been helpful\" style sign-offs mid-line; keeps the original point of view (we stays we, in both rewrite and fix pass);…"
+   },
+   {
+    "time": "15:27",
+    "title": "Built Store Humanizer Key",
+    "kind": "build",
+    "detail": "Saves the Kensite Humanizer's own OpenRouter key on this machine."
+   },
+   {
+    "time": "15:27",
+    "title": "Updated MCS Zahara PO Import 1.6",
+    "kind": "build",
+    "detail": "Review fixes: \"possible duplicate\" hold, resent marker, changed-and-found PO, zero state, no Zahara sign in for an empty week, one confirm line per s…"
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
