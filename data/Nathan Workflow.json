@@ -4851,6 +4851,18 @@
     "title": "Updated AES Transport Planner 5.4",
     "kind": "build",
     "detail": "The planner showed no jobs at all (Nathan, 09/12/2026)."
+   },
+   {
+    "time": "20:54",
+    "title": "Updated Ken Agent V32.6",
+    "kind": "build",
+    "detail": "The AES planner feed goes to GitHub as compact JSON (was indent=1, 1.05 MB on..."
+   },
+   {
+    "time": "20:57",
+    "title": "Updated AES Transport Planner 5.5",
+    "kind": "build",
+    "detail": "When Ken's feed cannot be read the planner says so and locks editing (Nathan, 09/12/2026)."
    }
   ]
  },
