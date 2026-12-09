@@ -4819,6 +4819,12 @@
     "title": "Updated MCS Zahara PO Import 1.6",
     "kind": "build",
     "detail": "Review fixes: \"possible duplicate\" hold, resent marker, changed-and-found PO, zero state, no Zahara sign in for an empty week, one confirm line per s…"
+   },
+   {
+    "time": "15:42",
+    "title": "Updated MCS Zahara PO Import 1.7",
+    "kind": "build",
+    "detail": "Catch-ups reach back only to the earliest week in the record (empty record: none)."
    }
   ]
  },
