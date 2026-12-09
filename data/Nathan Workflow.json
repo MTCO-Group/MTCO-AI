@@ -4837,6 +4837,14 @@
     "title": "Updated MCS Zahara PO Import 2.0",
     "kind": "build",
     "detail": "Sent_fingerprint and sent_week carried like sent_before, so \"changed since sent\" compares with what was actually exported; expired POs with history s…"
+   },
+   {
+    "time": "17:28",
+    "title": "GitHub: 1 commit to Planner",
+    "kind": "github",
+    "repo": "LeeMcConvilleAES/Planner",
+    "tagline": true,
+    "detail": "Planner V5.4: read Ken's feed when it is over 1 MB. Plus 395 commits made by Ken and the apps"
    }
   ]
  },
