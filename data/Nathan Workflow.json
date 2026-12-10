@@ -4906,6 +4906,12 @@
     "title": "Updated Ken Agent V32.7",
     "kind": "build",
     "detail": "Ken can set up a new account customer in MCS"
+   },
+   {
+    "time": "15:49",
+    "title": "Updated Ken Agent V32.8",
+    "kind": "build",
+    "detail": "A new account customer now saves in MCS: Ken sends the free days list and a sales rep"
    }
   ]
  },
