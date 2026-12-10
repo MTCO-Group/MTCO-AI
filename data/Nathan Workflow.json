@@ -4864,6 +4864,14 @@
     "tagline": true,
     "detail": "Planner V5.5: read large feeds; banner and edit lock when the feed can…; Planner V5.4: read Ken's feed when it is over 1 MB. Plus 414 commits made by Ken and the apps"
    }
+  ],
+  "2026-12-10": [
+   {
+    "time": "14:13",
+    "title": "Built Ken Agent Name Check",
+    "kind": "build",
+    "detail": "Finds names used but never defined, anywhere in a Python file."
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
