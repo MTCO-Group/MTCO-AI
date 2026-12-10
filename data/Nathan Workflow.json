@@ -4900,6 +4900,12 @@
     "title": "Updated Ken Register Tasks 1.2",
     "kind": "build",
     "detail": "The Ken Agent task now runs the permanent Ken Launcher.py instead of a pinned version file."
+   },
+   {
+    "time": "14:48",
+    "title": "Updated Ken Agent V32.7",
+    "kind": "build",
+    "detail": "Ken can set up a new account customer in MCS"
    }
   ]
  },
