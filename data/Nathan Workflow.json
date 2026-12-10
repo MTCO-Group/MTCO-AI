@@ -4871,6 +4871,35 @@
     "title": "Built Ken Agent Name Check",
     "kind": "build",
     "detail": "Finds names used but never defined, anywhere in a Python file."
+   },
+   {
+    "time": "14:28",
+    "title": "Built Ken Dashboard Launcher",
+    "kind": "build",
+    "detail": "Opens Ken's dashboard from any machine, and says plainly what happened if it cannot."
+   },
+   {
+    "time": "14:28",
+    "title": "Updated Ken Dashboard Server 1.1",
+    "kind": "build",
+    "detail": "The lock port moved from 58733 to 58734."
+   },
+   {
+    "time": "14:28",
+    "title": "Updated Ken Launcher 1.2",
+    "kind": "build",
+    "detail": "The permanent entry point for the Ken Agent scheduled task, enabling fully remote deployments."
+   },
+   {
+    "time": "14:28",
+    "title": "Updated Ken Credential Transfer 1.2",
+    "kind": "build"
+   },
+   {
+    "time": "14:28",
+    "title": "Updated Ken Register Tasks 1.2",
+    "kind": "build",
+    "detail": "The Ken Agent task now runs the permanent Ken Launcher.py instead of a pinned version file."
    }
   ]
  },
