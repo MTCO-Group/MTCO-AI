@@ -1,11 +1,11 @@
 {
  "_comment": "Minutes of work saved by Ken and the Kensite automations, from the Ken Time Saved Index, as Ken Mission Control counts them. Totals only. Written by Push Time Saved.py.",
- "total_minutes": 128993,
- "year_minutes": 128993,
- "quarter_minutes": 99074,
- "month_minutes": 12144,
- "week_minutes": 6541,
- "today_minutes": 328,
+ "total_minutes": 129001,
+ "year_minutes": 129001,
+ "quarter_minutes": 99082,
+ "month_minutes": 12152,
+ "week_minutes": 6549,
+ "today_minutes": 336,
  "since": "2026-07-20",
  "adoption": {
   "weeks": [
@@ -91,7 +91,7 @@
    },
    {
     "w": "2026-12-07",
-    "kensite": 48,
+    "kensite": 49,
     "aes": 0
    }
   ],
@@ -100,34 +100,34 @@
    "2026-09": 291,
    "2026-10": 445,
    "2026-11": 350,
-   "2026-12": 92
+   "2026-12": 93
   }
  },
  "openrouter": {
   "today": {
-   "calls": 2,
-   "usd": 0.01
+   "calls": 3,
+   "usd": 0.02
   },
   "week": {
-   "calls": 48,
-   "usd": 0.36
+   "calls": 49,
+   "usd": 0.37
   },
   "month": {
-   "calls": 92,
-   "usd": 0.93
+   "calls": 93,
+   "usd": 0.94
   },
   "quarter": {
-   "calls": 887,
-   "usd": 8.85
+   "calls": 888,
+   "usd": 8.86
   },
   "year": {
-   "calls": 1293,
-   "usd": 9.68
+   "calls": 1294,
+   "usd": 9.69
   },
   "total": {
-   "calls": 1293,
-   "usd": 9.68
+   "calls": 1294,
+   "usd": 9.69
   }
  },
- "updated": "2026-12-10T10:22+00:00"
+ "updated": "2026-12-10T10:41+00:00"
 }
