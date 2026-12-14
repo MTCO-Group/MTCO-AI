@@ -4934,6 +4934,12 @@
     "repo": "MTCO-Group/Prep-Schedule",
     "tagline": true,
     "detail": "Update app.py from Automations folder. Plus 41 commits made by Ken and the apps"
+   },
+   {
+    "time": "16:55",
+    "title": "Updated Prep Schedule vs MCS Discrepancy Check 5.1",
+    "kind": "build",
+    "detail": "PART COLLECTIONS ARE NO LONGER PULLED ONTO THE OFF HIRE DATE."
    }
   ]
  },
