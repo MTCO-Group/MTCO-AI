@@ -4954,6 +4954,30 @@
     "title": "Updated Kensite Compound Drawing Generator 5.5",
     "kind": "build",
     "detail": "Shower trays and stray partition doors."
+   },
+   {
+    "time": "22:57",
+    "title": "Updated Ken Agent V32.9",
+    "kind": "build",
+    "detail": "A Site Builder drawing PDF now comes with what changed since the last issued PDF"
+   },
+   {
+    "time": "22:57",
+    "title": "Updated Ken Agent V33.0",
+    "kind": "build",
+    "detail": "Nathan can have a purchase order raised against the AI and IT division, for his AI budget"
+   },
+   {
+    "time": "23:00",
+    "title": "Updated Kensite Compound Drawings - Streamlit app 6.4",
+    "kind": "build",
+    "detail": "New asset, the 3+1/3+1 split cabin."
+   },
+   {
+    "time": "23:00",
+    "title": "Updated Kensite Compound DXF Converter 3.8",
+    "kind": "build",
+    "detail": "New asset, the 3+1/3+1 split cabin (toilets on both sides of a central corridor)."
    }
   ]
  },
