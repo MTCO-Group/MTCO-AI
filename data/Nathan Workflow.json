@@ -4941,6 +4941,20 @@
     "kind": "build",
     "detail": "PART COLLECTIONS ARE NO LONGER PULLED ONTO THE OFF HIRE DATE."
    }
+  ],
+  "2026-12-15": [
+   {
+    "time": "12:30",
+    "title": "Updated Compound Drawing Watcher 1.6",
+    "kind": "build",
+    "detail": "The PDF generator is always the latest one in the repo."
+   },
+   {
+    "time": "12:30",
+    "title": "Updated Kensite Compound Drawing Generator 5.5",
+    "kind": "build",
+    "detail": "Shower trays and stray partition doors."
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
