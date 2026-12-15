@@ -4968,6 +4968,14 @@
     "detail": "Nathan can have a purchase order raised against the AI and IT division, for his AI budget"
    },
    {
+    "time": "22:58",
+    "title": "GitHub: 4 commits to Compound-Builder",
+    "kind": "github",
+    "repo": "MTCO-Group/Compound-Builder",
+    "tagline": true,
+    "detail": "Site Builder Deploy: update streamlit_app.py; Site Builder Deploy: update generator/Kensite Compound DXF Converter.p…; Site Builder Deploy: update generator/Kensite Compound Drawing Generat…. Plus 31 commits made by Ken and the apps"
+   },
+   {
     "time": "23:00",
     "title": "Updated Kensite Compound Drawings - Streamlit app 6.4",
     "kind": "build",
