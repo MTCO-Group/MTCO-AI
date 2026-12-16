@@ -5002,6 +5002,30 @@
     "repo": "MTCO-Group/Compound-Builder",
     "tagline": true,
     "detail": "Site Builder Deploy V1.4 in place of V1.1; Site Builder Deploy V1.1: never pushes over newer work in the repo. Plus 8 commits made by Ken and the apps"
+   },
+   {
+    "time": "16:10",
+    "title": "Updated Site Builder Deploy 1.4",
+    "kind": "build",
+    "detail": "Never pushes over newer work."
+   },
+   {
+    "time": "16:10",
+    "title": "Updated Kensite Compound Drawings - Streamlit app 6.8",
+    "kind": "build",
+    "detail": "Work kept safe, new drawing tools and a draft PDF."
+   },
+   {
+    "time": "16:10",
+    "title": "Updated Kensite Compound Drawing Generator 5.6",
+    "kind": "build",
+    "detail": "Text labels and a faint logo on drafts."
+   },
+   {
+    "time": "16:10",
+    "title": "Updated Kensite Compound DXF Converter 4.2",
+    "kind": "build",
+    "detail": "Text labels."
    }
   ]
  },
