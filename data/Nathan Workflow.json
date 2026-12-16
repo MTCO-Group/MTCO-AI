@@ -4993,6 +4993,16 @@
     "kind": "build",
     "detail": "Ken can set up a new supplier in Zahara from a name and account code, and forward an..."
    }
+  ],
+  "2026-12-16": [
+   {
+    "time": "15:15",
+    "title": "GitHub: 1 commit to Compound-Builder",
+    "kind": "github",
+    "repo": "MTCO-Group/Compound-Builder",
+    "tagline": true,
+    "detail": "Site Builder Deploy V1.1: never pushes over newer work in the repo. Plus 7 commits made by Ken and the apps"
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
