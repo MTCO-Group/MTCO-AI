@@ -5040,6 +5040,18 @@
     "title": "Updated Ken Agent V33.2",
     "kind": "build",
     "detail": "Ken checks units in on MCS from the Yard App"
+   },
+   {
+    "time": "16:30",
+    "title": "Updated Ken Agent V33.3",
+    "kind": "build",
+    "detail": "Ken's AES road miles cache now lives on this machine, outside OneDrive"
+   },
+   {
+    "time": "16:30",
+    "title": "Updated Kensite Big Change Reconciliation Worker 5.9",
+    "kind": "build",
+    "detail": "Ken's AES road miles cache moved out of OneDrive to his local folder (Ken Agent 33.3), so _load_site_miles reads that first and falls back to the Ken…"
    }
   ]
  },
