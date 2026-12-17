@@ -5027,6 +5027,14 @@
     "kind": "build",
     "detail": "Text labels."
    }
+  ],
+  "2026-12-17": [
+   {
+    "time": "14:15",
+    "title": "Updated MCS Zahara PO Import 4.2",
+    "kind": "build",
+    "detail": "LIVE (Nathan, 16/12/2026): AUTO_IMPORT and SEND_EMAIL on, for POs dated from 16/12/2026."
+   }
   ]
  },
  "_comment": "Nathan Workflow work diary for the MTCO AI Roadmap app. Built 06/10/2026 from Ken's version history, the automation scripts' versions and dates, and known milestones. The app is public: work items only."
