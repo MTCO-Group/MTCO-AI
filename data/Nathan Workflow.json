@@ -5034,6 +5034,12 @@
     "title": "Updated MCS Zahara PO Import 4.2",
     "kind": "build",
     "detail": "LIVE (Nathan, 16/12/2026): AUTO_IMPORT and SEND_EMAIL on, for POs dated from 16/12/2026."
+   },
+   {
+    "time": "15:07",
+    "title": "Updated Ken Agent V33.2",
+    "kind": "build",
+    "detail": "Ken checks units in on MCS from the Yard App"
    }
   ]
  },
